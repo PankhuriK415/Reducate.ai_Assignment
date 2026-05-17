@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #023880; /* JG University Blue */
+  --color-brand-light: #0056b3;
+  --color-brand-dark: #011e47;
+  --color-accent: #f5a623; /* Gold/Orange accent */
+  --color-accent-light: #f7b74f;
+  --color-accent-dark: #e09419;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+}
